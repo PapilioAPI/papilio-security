@@ -45,7 +45,8 @@ class _CodeFormat:
         material = token_bytes(self._entropy_bytes)
         encoded = b32encode(material)
         raw = encoded.decode("ascii").rstrip("=")
-        code = "-".join(raw[index : index + 4] for index in range(0, len(raw), 4))
+        length = len(raw)
+        code = "-".join((raw[index : index + 4] for index in range(0, length, 4)))
         return code, raw
 
     def normalize(self, code: str) -> str | None:

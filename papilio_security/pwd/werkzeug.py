@@ -26,7 +26,9 @@ class WerkzeugLegacy(VerifyOnly):
 
     def verify(self, password: str | bytes, hash: str | bytes) -> bool:
         try:
-            return check_password_hash(ensure_str(hash), ensure_str(password))
+            hash_text = ensure_str(hash)
+            password_text = ensure_str(password)
+            return check_password_hash(hash_text, password_text)
         except (ValueError, OverflowError):
             raise HashVerificationError from None
 

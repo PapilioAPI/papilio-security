@@ -41,7 +41,8 @@ class StandardWebhookVerifier:
             return False
         if _TIMESTAMP.fullmatch(timestamp) is None:
             return False
-        if abs(int(self._clock()) - int(timestamp)) > self._tolerance:
+        now = self._clock()
+        if abs(int(now) - int(timestamp)) > self._tolerance:
             return False
 
         try:

@@ -40,7 +40,8 @@ class DjangoLegacy(VerifyOnly):
         try:
             encoded = ensure_str(hash)
             hasher = _HASHERS[encoded.partition("$")[0]]
-            return hasher.verify(ensure_str(password), encoded)
+            password_text = ensure_str(password)
+            return hasher.verify(password_text, encoded)
         except (KeyError, ValueError, OverflowError):
             raise HashVerificationError from None
 

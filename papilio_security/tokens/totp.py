@@ -38,7 +38,8 @@ class Totp:
         if digits not in (6, 7, 8):
             raise ValueError("TOTP codes must use six, seven or eight digits.")
         self._native = TOTP(secret, digits=digits, interval=period, digest=_HASHES[algorithm])
-        if len(self._native.byte_secret()) < 16:
+        decoded_secret = self._native.byte_secret()
+        if len(decoded_secret) < 16:
             raise ValueError("A TOTP secret must contain at least 128 bits.")
         self._digits = digits
         self._period = period
@@ -57,7 +58,10 @@ class Totp:
         """Find the newest matching counter without consuming it."""
         if len(code) != self._digits or not code.isascii() or not code.isdecimal():
             return None
-        timestamp = int(time()) if at is None else at
+        if at is None:
+            now = time()
+            at = int(now)
+        timestamp = at
         if timestamp < 0:
             raise ValueError("A TOTP timestamp cannot precede the Unix epoch.")
         counter = timestamp // self._period

@@ -33,7 +33,8 @@ class AwsKmsBox:
         previous_key_arns: tuple[str, ...] = (),
         session: Session | None = None,
     ) -> None:
-        key_arns = tuple(dict.fromkeys((key_arn, *previous_key_arns)))
+        unique = dict.fromkeys((key_arn, *previous_key_arns))
+        key_arns = tuple(unique)
         if any(_KEY_ARN.fullmatch(arn) is None for arn in key_arns):
             raise ValueError("Provide full KMS key ARNs, not key IDs or aliases.")
         if session is None:

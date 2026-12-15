@@ -37,7 +37,8 @@ class DiscordVerifier:
         """Check Discord's signature over the timestamp followed by the body."""
         if timestamp is None or signature is None or len(signature) != 128:
             return False
-        if not fresh(timestamp, self._clock(), self._tolerance):
+        now = self._clock()
+        if not fresh(timestamp, now, self._tolerance):
             return False
         try:
             decoded = bytes.fromhex(signature)

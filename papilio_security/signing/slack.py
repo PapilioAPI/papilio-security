@@ -39,7 +39,8 @@ class SlackVerifier:
         """Check the original body and Slack signature headers."""
         if timestamp is None or not signature or not signature.isascii():
             return False
-        if not fresh(timestamp, self._clock(), self._tolerance):
+        now = self._clock()
+        if not fresh(timestamp, now, self._tolerance):
             return False
         try:
             expected = self._verifier.generate_signature(timestamp=timestamp, body=body)
