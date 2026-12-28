@@ -1,5 +1,7 @@
 # HPKE
 
+> Development checkout · [Install from source](../README.md#install-from-source) first. Use the matching checkout for any Papilio package named in the examples.
+
 Use HPKE to send an encrypted message to a recipient without sharing a
 secret key with the sender. Start with the recipient's trusted public key.
 Only the recipient needs the matching private key.

@@ -1,5 +1,7 @@
 # Opaque token lifecycles
 
+> Development checkout · [Install from source](../README.md#install-from-source) first. Use the matching checkout for any Papilio package named in the examples.
+
 Why a token was issued determines what can happen after it matches. Use
 different codec instances for invitations, email verification, and
 session refresh. The codec does not own persistence, delivery, or

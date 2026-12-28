@@ -1,5 +1,7 @@
 # Verify Slack requests
 
+> Development checkout · [Install from source](../README.md#install-from-source) first. Use the matching checkout for any Papilio package named in the examples.
+
 Install the optional Slack adapter from PyPI.
 
 ```bash

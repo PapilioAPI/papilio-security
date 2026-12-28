@@ -1,5 +1,7 @@
 # Encrypt stored values with Fernet
 
+> Development checkout · [Install from source](../README.md#install-from-source) first. Use the matching checkout for any Papilio package named in the examples.
+
 Use `papilio_security.crypto.fernet.FernetBox` when you need to
 recover a small stored secret or read existing Fernet ciphertext. The
 adapter keeps the native Fernet format and uses the installed

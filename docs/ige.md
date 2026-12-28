@@ -1,5 +1,7 @@
 # AES-256-IGE compatibility
 
+> Development checkout · [Install from source](../README.md#install-from-source) first. Use the matching checkout for any Papilio package named in the examples.
+
 Use this adapter only with an existing format that requires AES-256-IGE.
 It processes raw blocks through `cryptg` and does not authenticate data.
 Use [AES-GCM](aead.md) or [XChaCha20-Poly1305](xchacha.md) for new data formats.

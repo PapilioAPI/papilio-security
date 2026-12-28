@@ -1,5 +1,7 @@
 # Verify GitHub webhook signatures
 
+> Development checkout · [Install from source](../README.md#install-from-source) first. Use the matching checkout for any Papilio package named in the examples.
+
 For the signed delivery ID and timestamp used by GitLab and other producers,
 see [Standard Webhooks](std.md). For Stripe events, use the
 [Stripe adapter](stripe.md). See the [verification index](README.md#signature-verification)

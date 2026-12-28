@@ -1,5 +1,7 @@
 # Verify Discord interactions
 
+> Development checkout · [Install from source](../README.md#install-from-source) first. Use the matching checkout for any Papilio package named in the examples.
+
 Install the Ed25519 extra from PyPI.
 
 ```bash

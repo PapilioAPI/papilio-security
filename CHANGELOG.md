@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+Hash passwords, sign requests, verify tokens and protect data with optional cryptographic backends.
+
+## Earlier releases
+
+
 ## 0.1.0
 
 The first public release of **Papilio Security**, typed security tools for

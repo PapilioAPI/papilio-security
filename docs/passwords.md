@@ -1,5 +1,7 @@
 # Passwords
 
+> Development checkout · [Install from source](../README.md#install-from-source) first. Use the matching checkout for any Papilio package named in the examples.
+
 Use `Passwords` in the account module that owns credentials. Construct it
 once when the application starts. The application stores encoded hashes,
 decides its password policy, and maps login outcomes to its own responses.
@@ -121,7 +123,7 @@ process. Choose it based on the process memory and CPU budget.
 from asyncio import run
 
 from papilio_security.pwd.asyncio import AsyncPasswords
-from papilio_tools.asyncio import thread
+from papilio_helpers.asyncio import thread
 
 
 async def main() -> None:
@@ -136,7 +138,7 @@ run(main())
 ```
 
 This prints `(True, None)`. The application owns the pool lifetime.
-Papilio Tools closes the pool at shutdown and waits for running tasks.
+Papilio Helpers closes the pool at shutdown and waits for running tasks.
 Cancelling an await can leave an operation running in its worker. To enable
 bcrypt migration, install both extras and pass
 `passwords=Passwords(legacy_bcrypt=True)` to `AsyncPasswords`.

@@ -1,5 +1,7 @@
 # AWS KMS envelope encryption
 
+> Development checkout · [Install from source](../README.md#install-from-source) first. Use the matching checkout for any Papilio package named in the examples.
+
 Use the optional AWS adapter when your AWS KMS key must remain in AWS. The
 AWS Encryption SDK obtains a fresh data key from KMS, encrypts the data
 locally, and embeds the encrypted data key in its native message format.

@@ -1,5 +1,7 @@
 # AES-SIV
 
+> Development checkout · [Install from source](../README.md#install-from-source) first. Use the matching checkout for any Papilio package named in the examples.
+
 Use AES-SIV when an existing format requires RFC 5297, or when deterministic
 authenticated encryption is an intentional requirement. The same key,
 plaintext, and ordered context produce the same ciphertext. That exposes

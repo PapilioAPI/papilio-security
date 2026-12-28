@@ -1,5 +1,7 @@
 # AES key wrapping
 
+> Development checkout · [Install from source](../README.md#install-from-source) first. Use the matching checkout for any Papilio package named in the examples.
+
 Use AES-KW or AES-KWP to protect cryptographic key material without
 constructing a JWE message or depending on a cloud KMS. Keep the wrapping
 key separate from the wrapped bytes.

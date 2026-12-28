@@ -1,5 +1,7 @@
 # Use Papilio Security with Dishka
 
+> Development checkout · [Install from source](../README.md#install-from-source) first. Use the matching checkout for any Papilio package named in the examples.
+
 Register security services at application scope. Providers stay optional, and
 the application still owns settings, keys, request handling, and persistence.
 

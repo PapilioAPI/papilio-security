@@ -1,5 +1,7 @@
 # XChaCha20-Poly1305
 
+> Development checkout · [Install from source](../README.md#install-from-source) first. Use the matching checkout for any Papilio package named in the examples.
+
 Use XChaCha20-Poly1305 for independent records when you want authenticated
 context and a random nonce without coordinating counters between workers.
 Choose the algorithm when defining the storage or protocol format. Its

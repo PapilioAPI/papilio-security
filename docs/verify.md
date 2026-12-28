@@ -1,5 +1,7 @@
 # Verify application-defined messages
 
+> Development checkout · [Install from source](../README.md#install-from-source) first. Use the matching checkout for any Papilio package named in the examples.
+
 Use these verifiers when your application defines the message format.
 Use a provider adapter for external webhooks. Pass the exact bytes that
 the producer authenticated and supply the key and algorithm from your

@@ -1,5 +1,7 @@
 # Secretstream
 
+> Development checkout · [Install from source](../README.md#install-from-source) first. Use the matching checkout for any Papilio package named in the examples.
+
 Use Secretstream when a file or another byte stream should be processed in
 bounded chunks. Use [XChaCha20-Poly1305](xchacha.md) instead for independent
 records you need to open in any order.

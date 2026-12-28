@@ -1,5 +1,7 @@
 # Authenticated encryption
 
+> Development checkout · [Install from source](../README.md#install-from-source) first. Use the matching checkout for any Papilio package named in the examples.
+
 Use AES-GCM, AES-GCM-SIV, or ChaCha20-Poly1305 when encrypted data must also belong
 to a specific record, tenant, or field. All authenticate optional associated data
 (`aad`) without encrypting it.

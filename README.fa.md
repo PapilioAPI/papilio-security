@@ -1,70 +1,45 @@
-<div align="center" dir="rtl">
+<div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amupouya/papilio-security/main/assets/logo-dark.webp">
-    <img src="https://raw.githubusercontent.com/amupouya/papilio-security/main/assets/logo-light.webp" width="540" alt="Papilio Security">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img src="assets/banner-light.svg" width="540" alt="Papilio Security">
   </picture>
   <h1>Papilio Security</h1>
-  <p>هش گذرواژه، توکن، امضا و رمزنگاری تایپ‌دار برای برنامه‌های ماژولار پایتون</p>
-  <p>
-    <a href="https://github.com/amupouya/papilio-security/blob/main/CHANGELOG.md"><img alt="نسخهٔ مخزن 0.1.0" src="https://img.shields.io/badge/version-0.1.0-4155DD"></a>
-    <a href="https://pypi.org/project/papilio-security/"><img alt="نسخهٔ منتشرشده در PyPI" src="https://img.shields.io/pypi/v/papilio-security?color=4155DD"></a>
-    <a href="https://github.com/amupouya/papilio-security/actions/workflows/ci.yml"><img alt="وضعیت CI روی main" src="https://github.com/amupouya/papilio-security/actions/workflows/ci.yml/badge.svg?branch=main&amp;event=push"></a>
-    <a href="https://t.me/papilio_framework"><img alt="کانال تلگرام Papilio" src="https://img.shields.io/badge/Telegram-Papilio-26A5E4?logo=telegram&amp;logoColor=white"></a>
-    <a href="https://pypi.org/project/papilio-security/"><img alt="پایتون 3.11–3.14" src="https://img.shields.io/badge/Python-3.11%E2%80%933.14-3776AB?logo=python&amp;logoColor=white"></a>
-    <a href="https://github.com/amupouya/papilio-security/blob/main/LICENSE"><img alt="مجوز MIT" src="https://img.shields.io/badge/license-MIT-7C3AED"></a>
-  </p>
-  <p>
-    <a href="https://github.com/amupouya/papilio-security/blob/main/docs/README.md">مستندات</a> ·
-    <a href="https://github.com/amupouya/papilio-security/releases">انتشارها</a> ·
-    <a href="https://github.com/amupouya/papilio-security/blob/main/CHANGELOG.md">تغییرات</a> ·
-    <a href="https://github.com/amupouya/papilio-security/blob/main/README.md">English</a>
-  </p>
 </div>
 
-<div dir="rtl">
+[English](README.md) · [راهنما](docs/README.md) · [معماری](ARCHITECTURE.md) · [مشارکت](CONTRIBUTING.md) · [امنیت](SECURITY.md) · [MIT](LICENSE)
 
-Papilio Security کتابخانه‌ای مستقل در مجموعهٔ Papilio است. افزونهٔ رمز عبور
-برای هش‌های جدید از Argon2id استفاده می‌کند و بعد از ورود موفق، در صورت
-نیاز هش جایگزین را به برنامه برمی‌گرداند. بستهٔ پایه
-[توکن‌های تصادفی](https://github.com/amupouya/papilio-security/blob/main/docs/tokens.md) برای لینک‌های یک‌بارمصرف و کلیدهای API
-قابل لغو و [کدهای بازیابی](https://github.com/amupouya/papilio-security/blob/main/docs/mfa.md) را فراهم می‌کند.
-افزونه‌ها برای اعتبارسنجی [JWT و کلیدهای چرخشی JWKS](https://github.com/amupouya/papilio-security/blob/main/docs/jwt.md)
-و پشتیبانی از [برنامه‌های TOTP](https://github.com/amupouya/papilio-security/blob/main/docs/mfa.md#set-up-totp) جداگانه نصب می‌شوند.
-بستهٔ پایه امضای وب‌هوک‌های [GitHub](https://github.com/amupouya/papilio-security/blob/main/docs/signing.md)
-و [Standard Webhooks از جمله GitLab](https://github.com/amupouya/papilio-security/blob/main/docs/std.md) را هم بررسی می‌کند.
-افزونه‌های [Stripe](https://github.com/amupouya/papilio-security/blob/main/docs/stripe.md)، [Slack](https://github.com/amupouya/papilio-security/blob/main/docs/slack.md) و
-[Discord](https://github.com/amupouya/papilio-security/blob/main/docs/discord.md) هم جدا نصب می‌شوند. برای پیام‌های برنامه از
-[HMAC یا Ed25519](https://github.com/amupouya/papilio-security/blob/main/docs/verify.md) استفاده کنید. افزونهٔ [Fernet](https://github.com/amupouya/papilio-security/blob/main/docs/fernet.md)
-برای رمزنگاری داده‌های ذخیره‌شده و چرخش کلید در دسترس است. از
-[AES-GCM، AES-GCM-SIV یا ChaCha20-Poly1305](https://github.com/amupouya/papilio-security/blob/main/docs/aead.md) می‌توانید برای احراز اصالت
-زمینهٔ رکورد هم استفاده کنید.
-[XChaCha20-Poly1305](https://github.com/amupouya/papilio-security/blob/main/docs/xchacha.md) با nonce تصادفی ۲۴ بایتی، جداگانه نصب می‌شود.
-[راهنمای رمزنگاری](https://github.com/amupouya/papilio-security/blob/main/docs/README.md#encryption) رمزنگاری جریانی، کلید عمومی، JWE فشرده و کلیدهای مدیریت‌شده با AWS KMS و Vault Transit را هم پوشش می‌دهد.
+هش رمز عبور، امضای درخواست، بررسی توکن و محافظت از داده‌ها با ابزارهای رمزنگاری اختیاری.
 
-## آزمایش رمز عبور
+کاربرد هر توکن را مشخص کنید. دادهٔ تأیید را نگه دارید و خود توکن را فقط به گیرندهٔ مجاز بدهید.
 
-با پایتون ۳٫۱۱ تا ۳٫۱۴ افزونه را از PyPI نصب کنید.
+## نصب از سورس
 
-```bash
-python -m pip install 'papilio-security[passwords]'
+نسخهٔ توسعه • پایتون >=3.11. در محیط مجازی و از ریشهٔ مخزن اجرا کنید.
+
+```sh
+python -m pip install .
 ```
 
-نمونه را با نام `example.py` ذخیره و با `python example.py` اجرا کنید.
+## نمونه
 
 ```python
-from papilio_security.pwd import Passwords
+from papilio_security.tokens import Tokens
 
-passwords = Passwords()
-password = "a local demo password"
-stored_hash = passwords.hash(password)
-print(passwords.verify_and_update(password, stored_hash))
+issuer = Tokens(purpose="invite")
+issued = issuer.issue()
+presented = issuer.parse(issued.token)
+assert presented is not None
+assert issuer.matches(presented, issued.verifier)
 ```
 
-خروجی `(True, None)` است. در [راهنمای رمز عبور](https://github.com/amupouya/papilio-security/blob/main/docs/passwords.md) مسیر
-مهاجرت از bcrypt و استفاده از workerهای محدود در برنامهٔ async آمده‌اند.
+## امکانات اختیاری
 
-## مجوز
+`passwords`, `passwords-bcrypt`, `passwords-django`, `passwords-werkzeug`, `passwords-async`, `passwords-dishka`, `stripe`, `slack`, `ed`, `fernet`, `aead`, `xchacha`, `secretstream`, `hpke`, `ige`, `jwe`, `kms-aws`, `kms-vault`, `siv`, `wrap`, `jwt`, `totp`
 
-Papilio Security از [مجوز MIT](https://github.com/amupouya/papilio-security/blob/main/LICENSE) استفاده می‌کند.
+نمونهٔ نصب
 
-</div>
+```sh
+python -m pip install ".[passwords]"
+```
+
+[راهنمای استفاده و تنظیمات](docs/README.md) · [GitHub Issues](https://github.com/PapilioAPI/papilio-security/issues)

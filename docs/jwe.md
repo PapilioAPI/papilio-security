@@ -1,5 +1,7 @@
 # Compact JWE
 
+> Development checkout · [Install from source](../README.md#install-from-source) first. Use the matching checkout for any Papilio package named in the examples.
+
 Use compact JWE when another service expects a standard encrypted string.
 Each message gets a fresh content-encryption key. A separate application
 key wraps that key. The result is a five-part, URL-safe string that you can

@@ -1,5 +1,7 @@
 # Authenticator and recovery codes
 
+> Development checkout · [Install from source](../README.md#install-from-source) first. Use the matching checkout for any Papilio package named in the examples.
+
 The application owns enrollment, encrypted storage of authenticator
 secrets, attempt limits, one-time consumption, and account recovery
 policy. Token helpers do not write to storage.

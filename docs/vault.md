@@ -1,5 +1,7 @@
 # Vault Transit
 
+> Development checkout · [Install from source](../README.md#install-from-source) first. Use the matching checkout for any Papilio package named in the examples.
+
 Use Vault Transit to encrypt with a named key managed by Vault. The
 application supplies a configured [hvac client](https://python-hvac.org/en/stable/)
 and keeps its normal credential, timeout, and transport settings.

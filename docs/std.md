@@ -1,5 +1,7 @@
 # Verify Standard Webhooks and GitLab deliveries
 
+> Development checkout · [Install from source](../README.md#install-from-source) first. Use the matching checkout for any Papilio package named in the examples.
+
 Use `StandardWebhookVerifier` for the symmetric `v1` signature defined by
 Standard Webhooks. The same verifier works with GitLab signing tokens because
 GitLab sends this format. Install the base package from the development

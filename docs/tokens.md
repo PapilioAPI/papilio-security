@@ -1,5 +1,7 @@
 # Opaque tokens
 
+> Development checkout · [Install from source](../README.md#install-from-source) first. Use the matching checkout for any Papilio package named in the examples.
+
 Use `papilio_security.tokens` for reset links, invitations, or API keys. The
 base package is enough to issue and match tokens. Install the development
 package with `python -m pip install papilio-security`. For the password reset example,

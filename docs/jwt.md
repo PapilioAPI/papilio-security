@@ -1,5 +1,7 @@
 # Verify JWTs and JWKS
 
+> Development checkout · [Install from source](../README.md#install-from-source) first. Use the matching checkout for any Papilio package named in the examples.
+
 Use the optional JWT adapter when your service receives signed JWTs from
 a trusted issuer. Choose the issuer, audience, and allowed signing
 algorithms in application configuration. Never select them from a token
