@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "papilio-security"
-version = "0.1.0"
+version = "0.1.0.dev0"
 description = "Typed security tools for modular Python applications"
 readme = "README.md"
 license = "MIT"
@@ -21,17 +21,16 @@ classifiers = [
 ]
 
 [project.urls]
-Source = "https://github.com/amupouya/papilio-security"
-Documentation = "https://github.com/amupouya/papilio-security/blob/main/docs/README.md"
-Changelog = "https://github.com/amupouya/papilio-security/blob/main/CHANGELOG.md"
-Issues = "https://github.com/amupouya/papilio-security/issues"
+Source = "https://github.com/PapilioAPI/papilio-security"
+Documentation = "https://github.com/PapilioAPI/papilio-security/tree/main/docs"
+Issues = "https://github.com/PapilioAPI/papilio-security/issues"
 
 [project.optional-dependencies]
 passwords = ["pwdlib[argon2]>=0.4.2,<0.5"]
 passwords-bcrypt = ["pwdlib[argon2,bcrypt]>=0.4.2,<0.5"]
 passwords-django = ["papilio-security[passwords]", "Django>=5.2.20,<7"]
 passwords-werkzeug = ["papilio-security[passwords]", "Werkzeug>=3.1.9,<4"]
-passwords-async = ["papilio-security[passwords]", "papilio-tools>=0.1,<1"]
+passwords-async = ["papilio-security[passwords]", "papilio-helpers==0.1.0.dev0"]
 passwords-dishka = ["papilio-security[passwords-async]", "dishka>=1.10.1,<2"]
 stripe = ["stripe>=17.1,<18"]
 slack = ["slack-sdk>=3.49,<4"]
@@ -55,7 +54,7 @@ totp = ["pyotp>=2.12.4,<3"]
 audit = ["pip-audit>=2.10,<3"]
 build = ["build>=1.2,<2", "twine>=6,<8"]
 test = ["pytest>=9,<10"]
-asvs-test = ["papilio-api[fastapi]>=0.1.1,<0.2", "httpx>=0.29,<1"]
+asvs-test = ["papilio-fastapi==0.1.0.dev0", "httpx>=0.29,<1"]
 dev = [
     { include-group = "build" },
     { include-group = "test" },
@@ -71,19 +70,7 @@ dev = [
 packages = ["papilio_security"]
 
 [tool.hatch.build.targets.sdist]
-only-include = [
-    "assets",
-    "docs",
-    "CHANGELOG.md",
-    "CONTRIBUTING.md",
-    "LICENSE",
-    "README.fa.md",
-    "README.md",
-    "papilio_security",
-    "pyproject.toml",
-    "tests",
-    "typings",
-]
+only-include = ["papilio_security", "tests", "docs", "assets", "benchmarks", "scripts", "typings", "CHANGELOG.md", "LICENSE", "README.md", "README.fa.md", "SECURITY.md", "CONTRIBUTING.md", "ARCHITECTURE.md", "pyproject.toml"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

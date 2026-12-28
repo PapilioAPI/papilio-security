@@ -1,12 +1,12 @@
 """Optional Dishka provider for an application-scoped password worker pool."""
 
-from collections.abc import AsyncIterator
+from collections.abc import AsyncGenerator
 
 try:
     from dishka import Provider, Scope
-    from papilio_tools.asyncio import thread
+    from papilio_helpers.asyncio import thread
 except ModuleNotFoundError as error:
-    if error.name not in {"dishka", "papilio_tools"}:
+    if error.name not in {"dishka", "papilio_helpers"}:
         raise
     raise ModuleNotFoundError(
         "Install 'papilio-security[passwords-dishka]' to use AsyncPasswordsProvider.",
@@ -30,6 +30,6 @@ class AsyncPasswordsProvider(Provider):
         self._passwords = passwords
         self.provide(self._open)
 
-    async def _open(self) -> AsyncIterator[AsyncPasswords]:
+    async def _open(self) -> AsyncGenerator[AsyncPasswords, None]:
         async with thread.pool(self._workers) as pool:
             yield AsyncPasswords(pool, passwords=self._passwords)

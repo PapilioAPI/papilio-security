@@ -3,9 +3,9 @@
 from concurrent.futures import ThreadPoolExecutor
 
 try:
-    from papilio_tools.asyncio import thread
+    from papilio_helpers.asyncio import thread
 except ModuleNotFoundError as error:
-    if error.name != "papilio_tools":
+    if error.name != "papilio_helpers":
         raise
     raise ModuleNotFoundError(
         "Install 'papilio-security[passwords-async]' to use async passwords."

@@ -1,6 +1,6 @@
 from asyncio import run
 
-from papilio_tools.asyncio import thread
+from papilio_helpers.asyncio import thread
 
 from papilio_security.pwd.asyncio import AsyncPasswords
 

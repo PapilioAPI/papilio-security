@@ -6,9 +6,9 @@ import httpx
 import pytest
 from cryptography.hazmat.primitives.asymmetric import rsa
 from jwt import encode
-from papilio_api.errors import NotFoundError
-from papilio_api.fastapi import Depends, FastAPI, problem_handlers
-from papilio_api.fastapi.security import authenticate, authorize
+from papilio_fastapi import Depends, FastAPI, problem_handlers
+from papilio_fastapi.security import authenticate, authorize
+from papilio_http.errors import NotFoundError
 
 from papilio_security.tokens.jwt import InvalidTokenError, JwtVerifier
 
