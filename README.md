@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" width="540" alt="Papilio Security">
+    <img src="assets/banner-light.svg" width="1120" alt="Papilio Security">
   </picture>
   <h1>Papilio Security</h1>
 </div>
@@ -12,9 +12,9 @@ Hash passwords, sign requests, verify tokens and protect data with optional cryp
 
 Use separate purposes for opaque tokens. Store the verifier and disclose the issued token only to its intended recipient.
 
-## Install from source
+## Install from a checkout
 
-Development build • Python >=3.11. Run in a virtual environment from the repository root.
+Python >=3.11 · Run from the repository root in a virtual environment.
 
 ```sh
 python -m pip install .
@@ -41,5 +41,9 @@ Example installation
 ```sh
 python -m pip install ".[passwords]"
 ```
+
+## Related packages
+
+[`papilio-http`](https://github.com/PapilioAPI/papilio-http) · [`papilio-files`](https://github.com/PapilioAPI/papilio-files) · [All Papilio packages](https://github.com/PapilioAPI/papilio#explore-the-ecosystem)
 
 [Usage and configuration](docs/README.md) · [GitHub Issues](https://github.com/PapilioAPI/papilio-security/issues)
