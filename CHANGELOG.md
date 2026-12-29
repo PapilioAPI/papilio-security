@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0
+## 0.0.1
 
 Hash passwords, sign requests, verify tokens and protect data with optional cryptographic backends.
 
